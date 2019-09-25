@@ -5,7 +5,11 @@ This password on its own however can be seen in the show running config which is
 enable secret _password_
 This is not enough encryption. Now we want to encrypt all of the passwords with a hard to bvreak format:
 service password-encryption
-* **Setting a username for remote logins**
-* **Enabling SSH access on a switch**
+* **Setting a username for remote logins:**
+Username _username_ priviledge 15 password 0 _password_
+* **Enabling SSH access on a switch:**
+crypto key generate rsa
+ip authentication-retries 3
+ssh time-out 120
 * **Configuring LINE and CONSOLE access**
 * **How to show MAC table**
