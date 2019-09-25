@@ -8,8 +8,8 @@ service password-encryption
 * **Setting a username for remote logins:**
 Username _username_ priviledge 15 password 0 _password_
 * **Enabling SSH access on a switch:**
-crypto key generate rsa
-ip authentication-retries 3
-ssh time-out 120
+1. crypto key generate rsa
+2. ip authentication-retries 3
+3. ssh time-out 120
 * **Configuring LINE and CONSOLE access**
 * **How to show MAC table**
