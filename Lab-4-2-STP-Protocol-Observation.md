@@ -1,4 +1,4 @@
-* ** command(s) to display port STP status/state**
+* **command(s) to display port STP status/state**
 
 * **identify root bridge**
 
