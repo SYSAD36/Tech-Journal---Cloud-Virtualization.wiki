@@ -1,5 +1,5 @@
-* **command(s) to display port STP status/state**
+* **Command(s) to display port STP status/state**
 
-* **identify root bridge**
+* **Identify root bridge**
 
 * **How to display VLAN interface MAC addresses**
