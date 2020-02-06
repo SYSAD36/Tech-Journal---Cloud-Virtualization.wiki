@@ -1,4 +1,4 @@
 * [[ESXi]]
 * [[vCenter]]
-* [[Deploying Host Profiles]]
+* [[Tech Journal 3 - Deploying Host Profiles]]
 
