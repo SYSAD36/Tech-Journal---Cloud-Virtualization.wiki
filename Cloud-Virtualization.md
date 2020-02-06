@@ -1,4 +1,4 @@
-[[ESXi]]
-[[vCenter]]
-[[Deploying Host Profiles]]
+* [[ESXi]]
+* [[vCenter]]
+* [[Deploying Host Profiles]]
 
