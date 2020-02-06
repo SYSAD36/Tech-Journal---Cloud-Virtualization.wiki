@@ -1,6 +1,6 @@
-# Welcome to the Tech-Journal---Routing-Switching wiki!
+# Welcome to the Tech-Journal---Cloud Virtualization wiki!
 ## Course Journal
-* [[Routing/Switching]]
+* [[Cloud Virtualization]]
 
 ***
 
