@@ -3,6 +3,14 @@
 
 1. Go to the ESXi server you added to vCenter
 
-2. Go to "Configuration," then "Storage," and then finally "Storage Adapters"
+2. Go to "Configuration," then "Storage," "Storage Adapters," and finally "add Static Target Server."
 
-3. 
+3. "iSCSI Server: 129.168.3.57" with port 3260
+
+4. IQN should be assigned by your professor, and then click "OK"
+
+5. "Rescan Adapter"
+
+6. Go to Datastore -> Storage -> New Datastore -> Type (VMFS) -> SYS350-LUN03 - VMFS 6 - Defaults
+
+7. When you have created your datastore make a new folder in it by clicking "New Folder," name it and hit "OK"
